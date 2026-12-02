@@ -36,12 +36,12 @@ const socialLinks = [
 ];
 
 const coreStack = [
+  "Generative AI",
+  "Agentic AI",
+  "RAG & Vector DBs",
   "React",
-  "JavaScript",
-  "Tailwind CSS",
   "Node.js",
-  "Express",
-  "MongoDB",
+  "Microservices",
 ];
 
 const Hero = () => {
@@ -81,22 +81,22 @@ const Hero = () => {
             {/* Role Eyebrow + Headline */}
             <div className="space-y-3 opacity-0 animate-fade-in-delay-1">
               <p className="font-mono text-xs sm:text-sm uppercase tracking-[0.22em] text-primary font-medium">
-                Software &amp; Full-Stack Web Developer
+                AI Engineer &amp; Full-Stack Developer
               </p>
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1]">
                 Hi, I&apos;m{" "}
                 <span className="text-gradient text-glow">Surya Teja</span>
               </h1>
               <p className="text-xl sm:text-2xl font-semibold text-foreground/90 leading-snug">
-                Turning ideas into clean, scalable web software.
+                Building intelligent AI systems &amp; scalable full-stack platforms.
               </p>
             </div>
 
             {/* Bio */}
             <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto lg:mx-0 leading-relaxed opacity-0 animate-fade-in-delay-2">
-              I build responsive, user-focused applications across the stack —
-              combining thoughtful UI design, clean maintainable code, and a
-              mindset of continuous improvement.
+              I engineer production-grade Generative AI, Agentic AI, and RAG
+              knowledge systems backed by clean full-stack architecture, vector
+              databases, and resilient microservices.
             </p>
 
             {/* Primary & Secondary CTAs */}
@@ -229,7 +229,7 @@ const Hero = () => {
                   <pre className="overflow-x-auto text-slate-200">
                     <code>
                       <span className="text-violet-400">const</span>{" "}
-                      <span className="text-cyan-300">developer</span>{" "}
+                      <span className="text-cyan-300">engineer</span>{" "}
                       <span className="text-slate-400">=</span> {"{\n"}
                       {"  "}
                       <span className="text-sky-300">name</span>:{" "}
@@ -240,29 +240,27 @@ const Hero = () => {
                       {"  "}
                       <span className="text-sky-300">role</span>:{" "}
                       <span className="text-emerald-300">
-                        &quot;Software Developer&quot;
-                      </span>
-                      ,{"\n"}
-                      {"  "}
-                      <span className="text-sky-300">location</span>:{" "}
-                      <span className="text-emerald-300">
-                        &quot;Hyderabad, India&quot;
+                        &quot;AI Engineer &amp; Full-Stack Dev&quot;
                       </span>
                       ,{"\n"}
                       {"  "}
                       <span className="text-sky-300">focus</span>: [
                       <span className="text-emerald-300">
-                        &quot;Frontend UI&quot;
+                        &quot;GenAI &amp; AI Agents&quot;
                       </span>
                       ,{" "}
                       <span className="text-emerald-300">
-                        &quot;Full-Stack Apps&quot;
+                        &quot;RAG &amp; Vector DBs&quot;
+                      </span>
+                      ,{" "}
+                      <span className="text-emerald-300">
+                        &quot;Microservices&quot;
                       </span>
                       ],{"\n"}
                       {"  "}
-                      <span className="text-sky-300">motto</span>:{" "}
+                      <span className="text-sky-300">location</span>:{" "}
                       <span className="text-emerald-300">
-                        &quot;Code. Create. Improve.&quot;
+                        &quot;Hyderabad, India&quot;
                       </span>
                       ,{"\n"}
                       {"  "}
@@ -277,42 +275,38 @@ const Hero = () => {
                     <code>
                       {"{\n"}
                       {"  "}
-                      <span className="text-sky-300">&quot;frontend&quot;</span>: [
-                      <span className="text-emerald-300">&quot;React&quot;</span>
+                      <span className="text-sky-300">&quot;ai&quot;</span>: [
+                      <span className="text-emerald-300">&quot;GenAI&quot;</span>
                       ,{" "}
                       <span className="text-emerald-300">
-                        &quot;Tailwind CSS&quot;
+                        &quot;Agentic AI&quot;
                       </span>
                       ,{" "}
+                      <span className="text-emerald-300">&quot;RAG&quot;</span>
+                      ,{" "}
                       <span className="text-emerald-300">
-                        &quot;JavaScript&quot;
+                        &quot;LLMs &amp; Vector DBs&quot;
                       </span>
                       ],{"\n"}
                       {"  "}
-                      <span className="text-sky-300">&quot;backend&quot;</span>: [
+                      <span className="text-sky-300">&quot;fullstack&quot;</span>: [
+                      <span className="text-emerald-300">&quot;React&quot;</span>
+                      ,{" "}
                       <span className="text-emerald-300">
                         &quot;Node.js&quot;
                       </span>
                       ,{" "}
                       <span className="text-emerald-300">
-                        &quot;Express&quot;
+                        &quot;Microservices&quot;
                       </span>
-                      ,{" "}
+                      ],{"\n"}
+                      {"  "}
+                      <span className="text-sky-300">&quot;data&quot;</span>: [
                       <span className="text-emerald-300">
                         &quot;MongoDB&quot;
                       </span>
                       ,{" "}
                       <span className="text-emerald-300">&quot;SQL&quot;</span>
-                      ],{"\n"}
-                      {"  "}
-                      <span className="text-sky-300">&quot;workflow&quot;</span>: [
-                      <span className="text-emerald-300">
-                        &quot;Git &amp; GitHub&quot;
-                      </span>
-                      ,{" "}
-                      <span className="text-emerald-300">
-                        &quot;Clean Code&quot;
-                      </span>
                       ]{"\n"}
                       {"}"}
                     </code>
@@ -324,11 +318,11 @@ const Hero = () => {
               <div className="border-t border-white/10 bg-white/[0.03] px-5 py-3.5 flex items-center justify-between gap-3 text-xs text-slate-400">
                 <span className="inline-flex items-center gap-1.5">
                   <Terminal className="h-3.5 w-3.5 text-primary" />
-                  Clean Architecture
+                  Microservices &amp; APIs
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <Sparkles className="h-3.5 w-3.5 text-cyan-400" />
-                  UI/UX Focused
+                  Agentic AI &amp; RAG
                 </span>
               </div>
             </div>

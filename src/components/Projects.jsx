@@ -16,9 +16,9 @@ const projects = [
     id: 2,
     title: "MindVaultAI — Multi-User RAG Platform",
     description:
-      "A production-grade, multi-user RAG (Retrieval-Augmented Generation) knowledge platform for indexing documents and querying grounded AI answers.",
-    image: "/projects/mindvault.svg",
-    tags: ["RAG", "AI Knowledge Base", "Multi-User"],
+      "A production-grade, multi-user RAG (Retrieval-Augmented Generation) knowledge platform for uploading private documents and querying grounded citations.",
+    image: "/projects/mindvault.png",
+    tags: ["RAG", "Vector DB", "Multi-User AI"],
     demoUrl: "https://mind-vault-ai-sigma.vercel.app/",
     githubUrl: "https://github.com/SuryaTejaElluri/MindVaultAI",
   },

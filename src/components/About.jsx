@@ -1,4 +1,4 @@
-import { Briefcase, Code, User } from "lucide-react";
+import { Bot, Code, Server } from "lucide-react";
 import React from "react";
 
 const About = () => {
@@ -10,28 +10,31 @@ const About = () => {
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-          <div className="space-y-6">
+          <div className="space-y-6 text-center md:text-left">
             <h3 className="text-2xl font-semibold">
-              Passionate Web developer and Problem Solver
+              AI Engineer &amp; Full-Stack Developer
             </h3>
-            <p className="text-muted-foreground">
-              {/* explain about you experience working with different things */}
-              I thrive on turning challenges into elegant, efficient web solutions. With a strong foundation in 
-              front-end and back-end development, I build responsive, user-friendly applications that deliver real value.
-              Whether it's optimizing performance, fixing bugs, or designing clean interfaces.
+            <p className="text-muted-foreground leading-relaxed">
+              I design and build production-ready AI systems and full-stack web
+              platforms — from Generative AI and autonomous AI agents to
+              Retrieval-Augmented Generation (RAG) pipelines backed by vector
+              databases.
             </p>
-            <p className="text-muted-foreground">
-              {/* explain what youre passionate about */}
-              I love every part of the process. My goal is simple: write meaningful code that solves real-world problems.
+            <p className="text-muted-foreground leading-relaxed">
+              Pairing modern frontend craft with resilient backend and
+              microservices architecture, my goal is to turn complex AI
+              capabilities into reliable, user-friendly software that solves
+              real-world problems.
             </p>
 
-            <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
+            <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center md:justify-start">
               <a href="#contact" className="cosmic-button">
                 Get in touch
               </a>
               <a
                 href="https://drive.google.com/file/d/1FRpmhHhoBSGCJPG1O8UCiXydpqvjTc0A/view?usp=sharing"
-                target="_"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
               >
                 Download Resume
@@ -43,41 +46,49 @@ const About = () => {
             <div className="gradient-border p-6 card-hover">
               <div className="flex items-start gap-4">
                 <div className="p-3 rounded-full bg-primary/10">
+                  <Bot className="h-6 w-6 text-primary" />
+                </div>
+                <div className="text-left">
+                  <h4 className="font-semibold text-lg">
+                    GenAI, Agentic AI &amp; RAG
+                  </h4>
+                  <p className="text-muted-foreground text-sm mt-1">
+                    Engineering LLM integrations, multi-step AI agents, and
+                    grounded RAG knowledge platforms powered by vector databases.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="gradient-border p-6 card-hover">
+              <div className="flex items-start gap-4">
+                <div className="p-3 rounded-full bg-primary/10">
                   <Code className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg">Web Development</h4>
-                  <p className="text-muted-foreground">
-                    Code that solves. Design that speaks.
-                        I’m a web developer who builds with purpose.
+                  <h4 className="font-semibold text-lg">
+                    Full-Stack Development
+                  </h4>
+                  <p className="text-muted-foreground text-sm mt-1">
+                    Building responsive, intuitive interfaces and end-to-end
+                    applications with React, Tailwind CSS, and modern web APIs.
                   </p>
                 </div>
               </div>
             </div>
+
             <div className="gradient-border p-6 card-hover">
               <div className="flex items-start gap-4">
                 <div className="p-3 rounded-full bg-primary/10">
-                  <User className="h-6 w-6 text-primary" />
+                  <Server className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg">UI/UX</h4>
-                  <p className="text-muted-foreground">
-                    Designing with purpose.
-                      Centered on clarity, usability, and user delight.
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div className="gradient-border p-6 card-hover">
-              <div className="flex items-start gap-4">
-                <div className="p-3 rounded-full bg-primary/10">
-                  <Briefcase className="h-6 w-6 text-primary" />
-                </div>
-                <div className="text-left">
-                  <h4 className="font-semibold text-lg">Problem Solving</h4>
-                  <p className="text-muted-foreground">
-                    Whether it’s fixing a bug, streamlining a process, or designing a better experience
-                     — I love solving problems that matter.
+                  <h4 className="font-semibold text-lg">
+                    Backend &amp; Microservices Architecture
+                  </h4>
+                  <p className="text-muted-foreground text-sm mt-1">
+                    Designing scalable Node.js services, clean REST APIs, and
+                    modular data pipelines built for production workloads.
                   </p>
                 </div>
               </div>
