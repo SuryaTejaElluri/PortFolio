@@ -6,14 +6,24 @@ const projects = [
     id: 1,
     title: "RevoGen — Hiring & Coding Test Platform",
     description:
-      "A hiring and technical assessment platform connecting recruiters and candidates with interactive coding tests and evaluation workflows.",
-    image: "/projects/revogen.svg",
-    tags: ["Hiring Platform", "Coding Tests", "Recruiter & Candidate"],
+      "A hiring platform for recruiters and candidates featuring resume screening, MCQ rounds, and proctored live coding tests.",
+    image: "/projects/revogen.jpg",
+    tags: ["Hiring Platform", "Coding Tests", "Resume AI"],
     demoUrl: "https://revo-gen.vercel.app/",
     githubUrl: "https://github.com/SuryaTejaElluri/RevoGen",
   },
   {
     id: 2,
+    title: "MindVaultAI — Multi-User RAG Platform",
+    description:
+      "A production-grade, multi-user RAG (Retrieval-Augmented Generation) knowledge platform for indexing documents and querying grounded AI answers.",
+    image: "/projects/mindvault.svg",
+    tags: ["RAG", "AI Knowledge Base", "Multi-User"],
+    demoUrl: "https://mind-vault-ai-sigma.vercel.app/",
+    githubUrl: "https://github.com/SuryaTejaElluri/MindVaultAI",
+  },
+  {
+    id: 3,
     title: "Weather App",
     description: "An app which can fetch both current and forecast weather.",
     image: "/projects/project1.png",
@@ -22,7 +32,7 @@ const projects = [
     githubUrl: "https://github.com/SuryaTejaElluri/Movies",
   },
   {
-    id: 3,
+    id: 4,
     title: "A Movies App",
     description:
       "Know the trending movies and fetch and save your favourite movies.",
@@ -32,7 +42,7 @@ const projects = [
     githubUrl: "https://github.com/SuryaTejaElluri/Movies",
   },
   {
-    id: 4,
+    id: 5,
     title: "E-commerce Platform",
     description:
       "Full-featured e-commerce platform with user authentication and payment processing.",

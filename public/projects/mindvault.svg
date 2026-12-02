@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060917" />
+      <stop offset="55%" stop-color="#0E142D" />
+      <stop offset="100%" stop-color="#071326" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(210 110) rotate(30) scale(340 220)">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(640 360) rotate(-20) scale(300 200)">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg)" />
+  <rect width="800" height="450" fill="url(#glow1)" />
+  <rect width="800" height="450" fill="url(#glow2)" />
+
+  <!-- Subtle grid -->
+  <g stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800" />
+    <path d="M160 0V450M320 0V450M480 0V450M640 0V450" />
+  </g>
+
+  <!-- Main Workspace Window -->
+  <rect x="64" y="48" width="672" height="354" rx="18" fill="#0B1022" fill-opacity="0.93" stroke="#FFFFFF" stroke-opacity="0.12" />
+  <rect x="64" y="48" width="672" height="42" rx="18" fill="#FFFFFF" fill-opacity="0.03" />
+  <line x1="64" y1="90" x2="736" y2="90" stroke="#FFFFFF" stroke-opacity="0.08" />
+
+  <!-- Window dots -->
+  <circle cx="92" cy="69" r="5" fill="#F43F5E" fill-opacity="0.85" />
+  <circle cx="110" cy="69" r="5" fill="#FBBF24" fill-opacity="0.85" />
+  <circle cx="128" cy="69" r="5" fill="#34D399" fill-opacity="0.85" />
+
+  <!-- Brand -->
+  <rect x="156" y="59" width="110" height="20" rx="6" fill="url(#accent)" fill-opacity="0.18" stroke="#8B5CF6" stroke-opacity="0.4" />
+  <text x="211" y="73" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="11" font-weight="700">MindVaultAI</text>
+
+  <rect x="590" y="59" width="118" height="20" rx="10" fill="#22D3EE" fill-opacity="0.16" stroke="#22D3EE" stroke-opacity="0.45" />
+  <text x="649" y="73" text-anchor="middle" fill="#CFFAFE" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" font-weight="600">Multi-User RAG</text>
+
+  <!-- Left Sidebar: Knowledge Vault Sources -->
+  <rect x="88" y="112" width="212" height="264" rx="12" fill="#0F172A" stroke="#FFFFFF" stroke-opacity="0.08" />
+  <text x="108" y="138" fill="#22D3EE" font-family="ui-monospace, monospace" font-size="10" font-weight="600">KNOWLEDGE VAULT</text>
+
+  <rect x="104" y="156" width="180" height="44" rx="8" fill="#8B5CF6" fill-opacity="0.15" stroke="#8B5CF6" stroke-opacity="0.4" />
+  <text x="118" y="175" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="600">Architecture.pdf</text>
+  <text x="118" y="191" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="9">Vectors indexed</text>
+
+  <rect x="104" y="212" width="180" height="44" rx="8" fill="#FFFFFF" fill-opacity="0.03" stroke="#FFFFFF" stroke-opacity="0.08" />
+  <text x="118" y="231" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="600">Product_Specs.md</text>
+  <text x="118" y="247" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">Chunked &amp; embedded</text>
+
+  <rect x="104" y="268" width="180" height="44" rx="8" fill="#FFFFFF" fill-opacity="0.03" stroke="#FFFFFF" stroke-opacity="0.08" />
+  <text x="118" y="287" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="600">Team_Notes.txt</text>
+  <text x="118" y="303" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">Workspace isolated</text>
+
+  <rect x="104" y="328" width="180" height="32" rx="8" fill="url(#accent)" fill-opacity="0.9" />
+  <text x="194" y="348" text-anchor="middle" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">+ Upload Knowledge</text>
+
+  <!-- Right Panel: RAG Query & Grounded Answer -->
+  <rect x="318" y="112" width="394" height="264" rx="12" fill="#060A17" stroke="#FFFFFF" stroke-opacity="0.08" />
+
+  <!-- Prompt Box -->
+  <rect x="336" y="130" width="358" height="44" rx="10" fill="#1E293B" fill-opacity="0.55" stroke="#FFFFFF" stroke-opacity="0.1" />
+  <text x="352" y="156" fill="#E2E8F0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Summarize key retrieval rules from our docs...</text>
+
+  <!-- Grounded Response Card -->
+  <rect x="336" y="190" width="358" height="122" rx="10" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.25" />
+  <text x="352" y="214" fill="#22D3EE" font-family="ui-monospace, monospace" font-size="10" font-weight="600">RETRIEVAL-AUGMENTED RESPONSE</text>
+  <rect x="352" y="228" width="318" height="8" rx="4" fill="#475569" />
+  <rect x="352" y="246" width="290" height="8" rx="4" fill="#475569" />
+  <rect x="352" y="264" width="246" height="8" rx="4" fill="#475569" />
+
+  <!-- Citations -->
+  <rect x="352" y="284" width="96" height="18" rx="5" fill="#8B5CF6" fill-opacity="0.2" stroke="#8B5CF6" stroke-opacity="0.4" />
+  <text x="400" y="296" text-anchor="middle" fill="#DDD6FE" font-family="ui-monospace, monospace" font-size="9">Source [1]</text>
+  <rect x="456" y="284" width="96" height="18" rx="5" fill="#22D3EE" fill-opacity="0.16" stroke="#22D3EE" stroke-opacity="0.4" />
+  <text x="504" y="296" text-anchor="middle" fill="#CFFAFE" font-family="ui-monospace, monospace" font-size="9">Source [2]</text>
+
+  <!-- Status Footer -->
+  <rect x="336" y="326" width="358" height="34" rx="8" fill="#10B981" fill-opacity="0.1" stroke="#10B981" stroke-opacity="0.3" />
+  <text x="354" y="347" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="10">Semantic Search + Grounded Citations Ready</text>
+</svg>
